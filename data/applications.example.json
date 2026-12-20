@@ -1,0 +1,9 @@
+{
+  "updatedAt": "2026-01-01T09:00:00Z",
+  "total": 3,
+  "applications": [
+    {"company":"Example Bank","role":"Graduate Analyst","appliedDate":"2026-01-02","currentStage":"assessment","nextStep":"Awaiting reply — online assessment completed 5 Jan","deadline":null,"location":"London","link":"","notes":"","history":[{"stage":"applied","stageType":null,"eventDate":"2026-01-02","note":"Application confirmation in email"},{"stage":"assessment","stageType":"online_assessment","eventDate":"2026-01-03","note":"Assessment invitation"}]},
+    {"company":"Sample Health","role":"Data Graduate","appliedDate":"2025-11-10","currentStage":"rejected","nextStep":"","deadline":null,"location":"","link":"","notes":"","history":[{"stage":"applied","stageType":null,"eventDate":"2025-11-10","note":"Application confirmation in email"},{"stage":"rejected","stageType":null,"eventDate":"2025-12-01","note":"Rejection email"}]},
+    {"company":"Demo Tech","role":"Junior AI Engineer","appliedDate":"2026-01-04","currentStage":"applied","nextStep":"","deadline":null,"location":"Remote","link":"","notes":"","history":[{"stage":"applied","stageType":null,"eventDate":"2026-01-04","note":"Application confirmation in email"}]}
+  ]
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Application Tracker</title>
+<style>
+:root{color-scheme:dark}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#0b1020;color:#e8ecf8}
+main{max-width:1100px;margin:auto;padding:28px 18px}h1{margin:0}.muted{color:#9aa7c7}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
+.card{background:#151d38;border:1px solid #26335c;border-radius:14px;padding:16px}.n{font-size:32px;font-weight:750}
+input{width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid #334477;background:#101831;color:inherit}
+table{width:100%;border-collapse:collapse;margin-top:16px}th,td{text-align:left;padding:10px;border-bottom:1px solid #26335c;vertical-align:top}
+.badge{padding:3px 8px;border-radius:999px;background:#334477}.rejected{background:#7f1d2d}.offer,.accepted{background:#14532d}
+.assessment,.interview{background:#155e75}.withdrawn{background:#713f12}
+@media(max-width:700px){th:nth-child(3),td:nth-child(3){display:none}}
+</style></head><body><main>
+<h1>Job Application Tracker — demo</h1><p class="muted">Sample data only. Build your own with Muse: see PROMPT.md</p><p class="muted" id="updated"></p>
+<section class="cards" id="cards"></section>
+<input id="q" placeholder="Search company, role or status">
+<table><thead><tr><th>Company</th><th>Role</th><th>Applied</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table>
+</main><script>
+const labels={applied:'Awaiting response / no answer',assessment:'Next stage',interview:'Interview',rejected:'Rejected',withdrawn:'Withdrawn',offer:'Offer',accepted:'Accepted',declined:'Declined'};
+let apps=[];
+fetch('data/applications.example.json').then(r=>r.json()).then(d=>{
+ apps=d.applications;
+ updated.textContent='Data updated at '+new Date(d.updatedAt).toLocaleString('en-GB');
+ const counts={};apps.forEach(a=>counts[a.currentStage]=(counts[a.currentStage]||0)+1);
+ cards.innerHTML=[['Total',apps.length],...Object.entries(counts).map(([k,v])=>[labels[k]||k,v])]
+  .map(([k,v])=>`<div class="card"><div class="n">${v}</div><div class="muted">${k}</div></div>`).join('');
+ render('');
+});
+function render(q){
+ rows.innerHTML=apps.filter(a=>JSON.stringify(a).toLowerCase().includes(q.toLowerCase()))
+ .map(a=>`<tr><td>${a.company}</td><td>${a.role}</td><td>${a.appliedDate||''}</td>
+ <td><span class="badge ${a.currentStage}">${labels[a.currentStage]||a.currentStage}</span>${a.nextStep?`<div class="muted">${a.nextStep}</div>`:''}</td></tr>`).join('');
+}
+q.oninput=e=>render(e.target.value);
+</script></body></html>
