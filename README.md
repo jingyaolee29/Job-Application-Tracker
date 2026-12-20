@@ -10,6 +10,20 @@ It visualises your job applications as an interactive Sankey flow and keeps
 itself updated from your email. **This repo contains no personal data** — you
 build your own copy with your own Muse, from your own inbox.
 
+## Introduction
+
+Job hunting generates hundreds of emails and very little clarity: confirmations,
+assessment invitations, interview invites, rejections, silence. This tracker
+turns that inbox noise into one picture — how many applications you have sent,
+how many are still awaiting a response, how many went silent, how many were
+rejected at each stage, and how many progressed towards an offer.
+
+Your Muse reads your application emails, deduplicates them, classifies each
+application by stage, and draws the whole funnel as an interactive Sankey
+diagram. Click a segment to see exactly which applications sit inside it.
+When new email arrives, the **Update status** button (or a daily compile)
+refreshes the data, and the header shows when it was last updated.
+
 ## What it does
 
 - Counts every application since a date you choose, deduplicated across
