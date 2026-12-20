@@ -26,6 +26,8 @@ refreshes the data, and the header shows when it was last updated.
 
 ![Sankey visualisation of job applications by stage, names redacted](docs/visualisation.svg)
 
+*Demo visualisation with fictional counts. It is a redrawn approximation of the live Space, not a direct screenshot, so ribbons and text may look less polished than the real thing — the live version is interactive and sharper.*
+
 ## What it does
 
 - Counts every application since a date you choose, deduplicated across
