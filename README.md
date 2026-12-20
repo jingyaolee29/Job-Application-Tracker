@@ -46,3 +46,46 @@ your own copy with your own Muse, from your own inbox.
 
 Your application data lives in your own Muse Space and your own email.
 Nothing here phones home; this repo is just the template.
+
+## Using it with other AI assistants
+
+The rules in `PROMPT.md` are assistant-agnostic. Muse gives the full
+experience because it combines connected email, a persistent interactive
+Space, scheduled updates and an agent-triggered **Update status** button.
+Other assistants can reproduce most of it if they have the right access:
+
+| Capability needed | Why | If unavailable |
+|---|---|---|
+| Email read access (Gmail/Outlook connector, MCP server, or exported mailbox) | Find confirmations, invitations, rejections, offers | Export/search your inbox yourself and paste or upload the results |
+| Persistent storage (app database, files, or a spreadsheet) | Keep applications and stage history between sessions | Keep `data/applications.json` (see the example file) in a repo or Drive and re-upload it each session |
+| Code execution / artifact or canvas rendering | Draw the Sankey flow and clickable lists | Ask for a static chart image or an HTML file you open locally |
+| Scheduled/background tasks | Daily silent updates | Re-run the update prompt manually when you want a refresh |
+| Agent actions from a button | **Update status** triggering an email check | Type "update my tracker from email" in chat instead |
+
+### Claude
+
+Connect Gmail/Google Drive if available in your plan, or upload an exported
+list of application emails. Paste `PROMPT.md` and ask for an artifact with
+the Sankey flow; store the data as JSON in the artifact or a Drive file.
+Without email access, Claude can still build and maintain the tracker from
+data you paste in.
+
+### Gemini
+
+With Google Workspace connected, Gemini can search Gmail and keep the data in
+Google Sheets/Drive. Paste `PROMPT.md`, ask it to search your mail for
+application confirmations and outcomes, write them to a sheet, and generate
+the chart. Scheduled refresh depends on your Gemini plan/features.
+
+### ChatGPT and others
+
+Use connectors/apps for Gmail or Outlook where available, otherwise upload
+exported emails or a CSV. Ask for a canvas/HTML tracker, and keep the JSON
+data file somewhere you can re-upload so the tracker survives between chats.
+
+### Privacy note for every assistant
+
+Only connect the mailbox your applications actually go to, grant read-only
+access where possible, and never paste passwords or verification codes into
+chat. Your application data should stay in your own account/storage — this
+repo is only the template.
