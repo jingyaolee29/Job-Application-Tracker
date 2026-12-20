@@ -1,9 +1,14 @@
 # Job Application Tracker for Muse
 
-A reusable job-application tracker Space for [Muse](https://muse.ai).
-It visualises your applications as an interactive Sankey flow and keeps itself
-updated from your email. **This repo contains no personal data** — you build
-your own copy with your own Muse, from your own inbox.
+A small project: building a Space in [Muse](https://muse.ai), and the
+final product of many iterations and boundary conditions set up along the way —
+what counts as an application, how duplicates merge, when silence becomes
+"No Answer", which roles are excluded, how each stage branches, and exactly
+how the agent may update the data from email.
+
+It visualises your job applications as an interactive Sankey flow and keeps
+itself updated from your email. **This repo contains no personal data** — you
+build your own copy with your own Muse, from your own inbox.
 
 ## What it does
 
