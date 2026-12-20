@@ -7,7 +7,7 @@ what counts as an application, how duplicates merge, when silence becomes
 how the agent may update the data from email.
 
 It visualises your job applications as an interactive Sankey flow and keeps
-itself updated from your email. **This repo contains no personal data** — you
+itself updated from your email. **This repo contains no application-level personal data** (the visualisation below shows aggregate counts only, names redacted) — you
 build your own copy with your own Muse, from your own inbox.
 
 ## Introduction
@@ -23,6 +23,8 @@ application by stage, and draws the whole funnel as an interactive Sankey
 diagram. Click a segment to see exactly which applications sit inside it.
 When new email arrives, the **Update status** button (or a daily compile)
 refreshes the data, and the header shows when it was last updated.
+
+![Sankey visualisation of job applications by stage, names redacted](docs/visualisation.svg)
 
 ## What it does
 

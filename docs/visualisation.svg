@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760">
+<rect width="1400" height="760" fill="#0b1020"/>
+<text x="50" y="65" font-family="sans-serif" font-size="40" font-weight="700" fill="#e8ecf8">Job Application Tracker</text>
+<text x="50" y="105" font-family="sans-serif" font-size="21" fill="#9aa7c7">Sankey visualisation — aggregate counts only, names redacted</text>
+<g opacity=".55">
+<polygon points="160,160 480,160 480,235 160,235" fill="#3896c8"/>
+<polygon points="160,235 480,263 480,549 160,521" fill="#7887a5"/>
+<polygon points="160,521 480,577 480,659 160,603" fill="#6e7382"/>
+<polygon points="160,603 480,687 480,720 160,720" fill="#c83c46"/>
+<polygon points="540,160 860,160 860,174 540,174" fill="#966edc"/>
+<polygon points="540,174 860,202 860,243 540,215" fill="#50b4be"/>
+<polygon points="540,215 860,271 860,288 540,232" fill="#c8963c"/>
+<polygon points="540,232 860,316 860,330 540,235" fill="#c83c46"/>
+</g>
+<g font-family="sans-serif" font-size="21" font-weight="700" fill="#e8ecf8">
+<rect x="100" y="160" width="60" height="560" rx="8" fill="#6474b4"/><text x="175" y="450">169 Applications</text>
+<rect x="480" y="160" width="60" height="75" rx="8" fill="#3896c8"/><text x="555" y="205">22 Next stage</text>
+<rect x="480" y="263" width="60" height="286" rx="8" fill="#7887a5"/><text x="555" y="415">84 Awaiting response</text>
+<rect x="480" y="577" width="60" height="82" rx="8" fill="#6e7382"/><text x="555" y="625">24 No Answer</text>
+<rect x="480" y="687" width="60" height="33" rx="8" fill="#c83c46"/><text x="555" y="712">39 Rejected at application</text>
+<rect x="860" y="160" width="55" height="14" rx="7" fill="#966edc"/><text x="930" y="174">1 Assessment centre</text>
+<rect x="860" y="202" width="55" height="41" rx="8" fill="#50b4be"/><text x="930" y="230">12 Awaiting reply</text>
+<rect x="860" y="271" width="55" height="17" rx="8" fill="#c8963c"/><text x="930" y="287">5 Withdrawn</text>
+<rect x="860" y="316" width="55" height="14" rx="7" fill="#c83c46"/><text x="930" y="330">4 Rejected</text>
+<rect x="860" y="370" width="55" height="14" rx="7" fill="#3cbe6e"/><text x="930" y="384">0 Offer → 0 Accept / 0 Decline</text>
+</g></svg>
